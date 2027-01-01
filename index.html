@@ -34,11 +34,15 @@ figcaption{position:absolute;inset:auto 0 0;background:#4a0817cc;color:#fff;padd
 @keyframes fall{to{transform:translate(60px,110vh) rotate(360deg)}}
 .band{font-size:2rem;line-height:1.6;white-space:nowrap;overflow:hidden;background:var(--deep)}
 @media(prefers-reduced-motion:reduce){.petal{display:none}}
+.hero{overflow:hidden}
+.hero img.back{position:absolute;inset:0;filter:blur(24px) brightness(.8);transform:scale(1.1)}
+.hero img.front{position:relative;object-fit:contain;object-position:center top}
 </style>
 </head>
 <body>
 <header class="hero">
-<img src="couple.jpg" onerror="this.onerror=null;this.src='p-stage.jpg'" alt="Ashim and Barsha">
+<img class="back" src="p-stage.jpg" alt="" aria-hidden="true">
+<img class="front" src="p-stage.jpg" alt="Ashim and Barsha">
 <div><h1>Ashim &amp; Barsha</h1><p>are getting married on Magh 20, 2083</p><a class="btn" href="#invite">Open invitation</a></div>
 </header>
 <div class="band" aria-hidden="true"></div>
