@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashim &amp; Barsha’s Wedding</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#6e0f24;--deep:#4a0817;--gold:#f2a814;--cream:#fffaf2;--blush:#ffe3da}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--deep);font:500 1.3rem/1.6 "Cormorant Garamond",Georgia,serif;text-align:center;overflow-x:hidden}
+h1,h2{font-family:"Great Vibes",cursive;font-weight:400;line-height:1.15}
+h1{font-size:clamp(3.6rem,13vw,8rem);color:#ffd23f;text-shadow:0 2px 4px #000,0 0 18px #3a0612,0 0 36px #3a0612}
+h2{font-size:clamp(2.8rem,8vw,4.8rem);color:var(--maroon);margin-bottom:.4em}
+p{max-width:36em;margin:0 auto 1em}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.hero{height:100vh;height:100svh;position:relative;color:#fff}
+.hero div{position:absolute;inset:auto 0 0;padding:7rem 1rem 4rem;background:linear-gradient(transparent,#3a0612ee)}
+.hero p{margin:0 auto}
+a.btn{display:inline-block;margin-top:1rem;padding:.6rem 1.8rem;border-radius:99px;background:var(--gold);color:var(--deep);text-decoration:none;font-weight:600}
+section{position:relative;padding:7rem max(2.4rem,5vw) 4.5rem;min-height:80vh;display:flex;flex-direction:column;justify-content:center}
+.dark{background:var(--maroon);color:var(--cream)}.dark h2{color:var(--gold)}
+.pink{background:var(--blush)}
+.grid{display:grid;gap:1.2rem;width:100%;max-width:1100px;margin:1.5rem auto 0;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+figure{border:6px solid #fff;outline:2px solid var(--gold);background:#fff;aspect-ratio:3/4;position:relative;border-radius:160px 160px 8px 8px;overflow:hidden}
+figure.wide{aspect-ratio:3/2;border-radius:8px}
+figcaption{position:absolute;inset:auto 0 0;background:#4a0817cc;color:#fff;padding:.3rem}
+.date{font-size:clamp(3rem,12vw,7rem);color:var(--maroon);line-height:1.1;font-weight:600}
+.garland{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-around;pointer-events:none;height:100px;overflow:hidden}
+.garland span{display:flex;flex-direction:column;align-items:center;font-size:18px;line-height:.95}
+.side{position:absolute;top:100px;bottom:0;width:2.2rem;display:flex;flex-direction:column;justify-content:space-around;align-items:center;font-size:1.5rem;pointer-events:none}
+.petal{position:fixed;top:-40px;pointer-events:none;z-index:9;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(360deg)}}
+.band{font-size:2rem;line-height:1.6;white-space:nowrap;overflow:hidden;background:var(--deep)}
+@media(prefers-reduced-motion:reduce){.petal{display:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+<img src="couple.jpg" onerror="this.onerror=null;this.src='p-stage.jpg'" alt="Ashim and Barsha">
+<div><h1>Ashim &amp; Barsha</h1><p>are getting married on Magh 20, 2083</p><a class="btn" href="#invite">Open invitation</a></div>
+</header>
+<div class="band" aria-hidden="true"></div>
+
+<section id="invite">
+<h2>Shubha Vivah</h2>
+<p lang="ne">शुभ विवाह</p>
+<p>Namaste and a warm welcome! With the blessings of our family, friends and well-wishers, we look forward to beginning this beautiful new chapter together.</p>
+<div class="grid">
+<figure><img src="p-stage.jpg" alt="The couple standing together with a bouquet"></figure>
+<figure><img src="p-bride.jpg" alt="Barsha seated, smiling at Ashim"></figure>
+<figure><img src="p-walk.jpg" alt="The couple walking hand in hand"></figure>
+</div>
+</section>
+
+<section class="pink">
+<h2>Hand in hand</h2>
+<p>Two hearts, two families and one promise: to walk together through every season of life.</p>
+<div class="grid">
+<figure class="wide"><img src="p-hands.jpg" alt="Holding hands, with rings and bangles"></figure>
+<figure class="wide"><img src="p-welcome.jpg" alt="Ashim taking Barsha’s hand"></figure>
+</div>
+</section>
+
+<section class="dark">
+<h2>Our story so far</h2>
+<p>Little moments that brought us to the big one.</p>
+<div class="grid">
+<figure><img src="p-graduation.jpg" alt="The couple in graduation gowns"><figcaption>Caps and gowns</figcaption></figure>
+<figure><img src="p-trip.jpg" alt="A selfie in the hills"><figcaption>Up in the hills</figcaption></figure>
+<figure><img src="p-dinner.jpg" alt="Dinner above the city lights"><figcaption>City lights</figcaption></figure>
+</div>
+</section>
+
+<section class="pink">
+<h2>Save the date</h2>
+<div class="date">Magh 20<br>2083</div>
+</section>
+
+<section>
+<h2>The venue</h2>
+<p><b>Green Land Banquet</b><br>Tribhuvan Hwy, Chandragiri</p>
+<p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Green+Land+Banquet+Chandragiri">Get directions</a></p>
+</section>
+
+<section class="dark">
+<h2>See you there</h2>
+<p>Bring your smiles and your blessings. Let’s dance, feast and make memories together. Your presence will be our most precious gift.</p>
+<p>With love and gratitude,<br>Ashim &amp; Barsha</p>
+</section>
+<div class="band" aria-hidden="true"></div>
+
+<script>
+const F=['🌸','🌼','🌺','🌹','🏵️','💮'];
+const el=(p,tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;p.appendChild(e);return e};
+document.querySelectorAll('.band').forEach(b=>b.textContent=F.join('').repeat(30));
+document.querySelectorAll('section').forEach(s=>{
+  const g=el(s,'div','garland');g.setAttribute('aria-hidden','true');
+  const n=Math.ceil(innerWidth/28);
+  for(let i=0;i<n;i++){const t=el(g,'span');const len=1+(i%6<4?i%6:6-i%6);
+    for(let k=0;k<len;k++)el(t,'b','',k%2?'🏵️':'🌼');el(t,'b','','🌹')}
+  ['left','right'].forEach((side,j)=>{const v=el(s,'div','side');v.style[side]='0';v.setAttribute('aria-hidden','true');
+    for(let i=0;i<12;i++)el(v,'span','',F[(i+j*3)%6])});
+});
+for(let i=0;i<30;i++){const p=el(document.body,'span','petal',F[i%4]);p.setAttribute('aria-hidden','true');
+  p.style.cssText=`left:${Math.random()*100}%;font-size:${12+Math.random()*16}px;animation-duration:${8+Math.random()*10}s;animation-delay:-${Math.random()*18}s`}
+</script>
+</body>
+</html>
